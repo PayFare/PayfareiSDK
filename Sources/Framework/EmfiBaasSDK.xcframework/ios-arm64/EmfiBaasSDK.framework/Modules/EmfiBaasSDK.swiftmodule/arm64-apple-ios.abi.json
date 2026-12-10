@@ -71,12 +71,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(EmfiBaasSDK.UserFlow.Type) -> (SwiftUI.Image?) -> EmfiBaasSDK.UserFlow",
+                "printedName": "(EmfiBaasSDK.UserFlow.Type) -> (SwiftUI.Image?, Swift.String?, CoreGraphics.CGFloat?) -> EmfiBaasSDK.UserFlow",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(SwiftUI.Image?) -> EmfiBaasSDK.UserFlow",
+                    "printedName": "(SwiftUI.Image?, Swift.String?, CoreGraphics.CGFloat?) -> EmfiBaasSDK.UserFlow",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -87,7 +87,7 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Tuple",
-                        "printedName": "(cardIcon: SwiftUI.Image?)",
+                        "printedName": "(cardIcon: SwiftUI.Image?, shadowColor: Swift.String?, cornerRadius: CoreGraphics.CGFloat?)",
                         "children": [
                           {
                             "kind": "TypeNominal",
@@ -99,6 +99,34 @@
                                 "name": "Image",
                                 "printedName": "SwiftUI.Image",
                                 "usr": "s:7SwiftUI5ImageV"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "Swift.String?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "CoreGraphics.CGFloat?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "CGFloat",
+                                "printedName": "CoreGraphics.CGFloat",
+                                "usr": "s:14CoreFoundation7CGFloatV"
                               }
                             ],
                             "usr": "s:Sq"
@@ -124,8 +152,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:11EmfiBaasSDK8UserFlowO15viewVirtualCardyAC7SwiftUI5ImageVSg_tcACmF",
-            "mangledName": "$s11EmfiBaasSDK8UserFlowO15viewVirtualCardyAC7SwiftUI5ImageVSg_tcACmF",
+            "usr": "s:11EmfiBaasSDK8UserFlowO15viewVirtualCardyAC7SwiftUI5ImageVSg_SSSg14CoreFoundation7CGFloatVSgtcACmF",
+            "mangledName": "$s11EmfiBaasSDK8UserFlowO15viewVirtualCardyAC7SwiftUI5ImageVSg_SSSg12CoreGraphics7CGFloatVSgtcACmF",
             "moduleName": "EmfiBaasSDK",
             "declAttributes": [
               "RawDocComment"
@@ -179,12 +207,12 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(EmfiBaasSDK.UserFlow.Type) -> (SwiftUI.Image?) -> EmfiBaasSDK.UserFlow",
+                "printedName": "(EmfiBaasSDK.UserFlow.Type) -> (SwiftUI.Image?, Swift.String?, CoreGraphics.CGFloat?) -> EmfiBaasSDK.UserFlow",
                 "children": [
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(SwiftUI.Image?) -> EmfiBaasSDK.UserFlow",
+                    "printedName": "(SwiftUI.Image?, Swift.String?, CoreGraphics.CGFloat?) -> EmfiBaasSDK.UserFlow",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -195,7 +223,7 @@
                       {
                         "kind": "TypeNominal",
                         "name": "Tuple",
-                        "printedName": "(cardIcon: SwiftUI.Image?)",
+                        "printedName": "(cardIcon: SwiftUI.Image?, shadowColor: Swift.String?, cornerRadius: CoreGraphics.CGFloat?)",
                         "children": [
                           {
                             "kind": "TypeNominal",
@@ -207,6 +235,34 @@
                                 "name": "Image",
                                 "printedName": "SwiftUI.Image",
                                 "usr": "s:7SwiftUI5ImageV"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "Swift.String?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ],
+                            "usr": "s:Sq"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Optional",
+                            "printedName": "CoreGraphics.CGFloat?",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "CGFloat",
+                                "printedName": "CoreGraphics.CGFloat",
+                                "usr": "s:14CoreFoundation7CGFloatV"
                               }
                             ],
                             "usr": "s:Sq"
@@ -232,8 +288,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:11EmfiBaasSDK8UserFlowO16cardProvisioningyAC7SwiftUI5ImageVSg_tcACmF",
-            "mangledName": "$s11EmfiBaasSDK8UserFlowO16cardProvisioningyAC7SwiftUI5ImageVSg_tcACmF",
+            "usr": "s:11EmfiBaasSDK8UserFlowO16cardProvisioningyAC7SwiftUI5ImageVSg_SSSg14CoreFoundation7CGFloatVSgtcACmF",
+            "mangledName": "$s11EmfiBaasSDK8UserFlowO16cardProvisioningyAC7SwiftUI5ImageVSg_SSSg12CoreGraphics7CGFloatVSgtcACmF",
             "moduleName": "EmfiBaasSDK",
             "declAttributes": [
               "RawDocComment"
@@ -8692,6 +8748,432 @@
         "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "EmfiBaasSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CardIcon",
+        "printedName": "CardIcon",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "card",
+            "printedName": "card",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Image?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Image",
+                    "printedName": "SwiftUI.Image",
+                    "usr": "s:7SwiftUI5ImageV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvp",
+            "mangledName": "$s11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvp",
+            "moduleName": "EmfiBaasSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Image?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Image",
+                        "printedName": "SwiftUI.Image",
+                        "usr": "s:7SwiftUI5ImageV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvg",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvg",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Image?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Image",
+                        "printedName": "SwiftUI.Image",
+                        "usr": "s:7SwiftUI5ImageV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvs",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvs",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvM",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV4card7SwiftUI5ImageVSgvM",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "shadowColor",
+            "printedName": "shadowColor",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Color?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Color",
+                    "printedName": "SwiftUI.Color",
+                    "usr": "s:7SwiftUI5ColorV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvp",
+            "mangledName": "$s11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvp",
+            "moduleName": "EmfiBaasSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvg",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvg",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "SwiftUI.Color?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Color",
+                        "printedName": "SwiftUI.Color",
+                        "usr": "s:7SwiftUI5ColorV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvs",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvs",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvM",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV11shadowColor7SwiftUI0G0VSgvM",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "cornerRadius",
+            "printedName": "cornerRadius",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11EmfiBaasSDK8CardIconV12cornerRadius14CoreFoundation7CGFloatVSgvp",
+            "mangledName": "$s11EmfiBaasSDK8CardIconV12cornerRadius12CoreGraphics7CGFloatVSgvp",
+            "moduleName": "EmfiBaasSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV12cornerRadius14CoreFoundation7CGFloatVSgvg",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV12cornerRadius12CoreGraphics7CGFloatVSgvg",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CoreGraphics.CGFloat?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGFloat",
+                        "printedName": "CoreGraphics.CGFloat",
+                        "usr": "s:14CoreFoundation7CGFloatV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV12cornerRadius14CoreFoundation7CGFloatVSgvs",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV12cornerRadius12CoreGraphics7CGFloatVSgvs",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11EmfiBaasSDK8CardIconV12cornerRadius14CoreFoundation7CGFloatVSgvM",
+                "mangledName": "$s11EmfiBaasSDK8CardIconV12cornerRadius12CoreGraphics7CGFloatVSgvM",
+                "moduleName": "EmfiBaasSDK",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(card:shadowColor:cornerRadius:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CardIcon",
+                "printedName": "EmfiBaasSDK.CardIcon",
+                "usr": "s:11EmfiBaasSDK8CardIconV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "SwiftUI.Image?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Image",
+                    "printedName": "SwiftUI.Image",
+                    "usr": "s:7SwiftUI5ImageV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CoreGraphics.CGFloat?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGFloat",
+                    "printedName": "CoreGraphics.CGFloat",
+                    "usr": "s:14CoreFoundation7CGFloatV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:11EmfiBaasSDK8CardIconV4card11shadowColor12cornerRadiusAC7SwiftUI5ImageVSg_SSSg14CoreFoundation7CGFloatVSgtcfc",
+            "mangledName": "$s11EmfiBaasSDK8CardIconV4card11shadowColor12cornerRadiusAC7SwiftUI5ImageVSg_SSSg12CoreGraphics7CGFloatVSgtcfc",
+            "moduleName": "EmfiBaasSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:11EmfiBaasSDK8CardIconV",
+        "mangledName": "$s11EmfiBaasSDK8CardIconV",
+        "moduleName": "EmfiBaasSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -36949,13 +37431,13 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "SwiftUI.Image?",
+                "printedName": "EmfiBaasSDK.CardIcon?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Image",
-                    "printedName": "SwiftUI.Image",
-                    "usr": "s:7SwiftUI5ImageV"
+                    "name": "CardIcon",
+                    "printedName": "EmfiBaasSDK.CardIcon",
+                    "usr": "s:11EmfiBaasSDK8CardIconV"
                   }
                 ],
                 "usr": "s:Sq"
@@ -36968,8 +37450,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:11EmfiBaasSDK20CardProvisioningViewV8cardIcon9viewModelAC7SwiftUI5ImageVSg_AA0defJ0Ctcfc",
-            "mangledName": "$s11EmfiBaasSDK20CardProvisioningViewV8cardIcon9viewModelAC7SwiftUI5ImageVSg_AA0defJ0Ctcfc",
+            "usr": "s:11EmfiBaasSDK20CardProvisioningViewV8cardIcon9viewModelAcA0dH0VSg_AA0defJ0Ctcfc",
+            "mangledName": "$s11EmfiBaasSDK20CardProvisioningViewV8cardIcon9viewModelAcA0dH0VSg_AA0defJ0Ctcfc",
             "moduleName": "EmfiBaasSDK",
             "declAttributes": [
               "Preconcurrency",
@@ -72183,15 +72665,7 @@
             "mangledName": "$s11EmfiBaasSDK22AppLocalizationManagerC15unownedExecutorScevp",
             "moduleName": "EmfiBaasSDK",
             "implicit": true,
-            "intro_Macosx": "10.15",
-            "intro_iOS": "13.0",
-            "intro_tvOS": "13.0",
-            "intro_watchOS": "6.0",
             "declAttributes": [
-              "Available",
-              "Available",
-              "Available",
-              "Available",
               "Final",
               "Nonisolated",
               "Semantics"
@@ -72340,15 +72814,7 @@
             "mangledName": "$s11EmfiBaasSDK19LocalizationManagerC15unownedExecutorScevp",
             "moduleName": "EmfiBaasSDK",
             "implicit": true,
-            "intro_Macosx": "10.15",
-            "intro_iOS": "13.0",
-            "intro_tvOS": "13.0",
-            "intro_watchOS": "6.0",
             "declAttributes": [
-              "Available",
-              "Available",
-              "Available",
-              "Available",
               "Final",
               "Nonisolated",
               "Semantics"
@@ -155723,21 +156189,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "SwiftUI.Image?",
+                "printedName": "EmfiBaasSDK.CardIcon?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Image",
-                    "printedName": "SwiftUI.Image",
-                    "usr": "s:7SwiftUI5ImageV"
+                    "name": "CardIcon",
+                    "printedName": "EmfiBaasSDK.CardIcon",
+                    "usr": "s:11EmfiBaasSDK8CardIconV"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Func",
-            "usr": "s:11EmfiBaasSDK20VirtualCardViewModelC03setE4Iconyy7SwiftUI5ImageVSgF",
-            "mangledName": "$s11EmfiBaasSDK20VirtualCardViewModelC03setE4Iconyy7SwiftUI5ImageVSgF",
+            "usr": "s:11EmfiBaasSDK20VirtualCardViewModelC03setE4IconyyAA0eI0VSgF",
+            "mangledName": "$s11EmfiBaasSDK20VirtualCardViewModelC03setE4IconyyAA0eI0VSgF",
             "moduleName": "EmfiBaasSDK",
             "declAttributes": [
               "Custom",
@@ -159613,15 +160079,7 @@
             "mangledName": "$s11EmfiBaasSDK11SessionInfoC15unownedExecutorScevp",
             "moduleName": "EmfiBaasSDK",
             "implicit": true,
-            "intro_Macosx": "10.15",
-            "intro_iOS": "13.0",
-            "intro_tvOS": "13.0",
-            "intro_watchOS": "6.0",
             "declAttributes": [
-              "Available",
-              "Available",
-              "Available",
-              "Available",
               "Final",
               "Nonisolated",
               "Semantics"
@@ -181857,6 +182315,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "BidirectionalCollection",
             "printedName": "BidirectionalCollection",
             "children": [
@@ -182775,6 +183240,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "ReferenceConvertible",
             "printedName": "ReferenceConvertible",
             "children": [
@@ -183169,6 +183641,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "_FormatSpecifiable",
             "printedName": "_FormatSpecifiable",
             "children": [
@@ -183265,6 +183744,20 @@
             "printedName": "Comparable",
             "usr": "s:SL",
             "mangledName": "$sSL"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ConvertibleFromBytes",
+            "printedName": "ConvertibleFromBytes",
+            "usr": "s:s20ConvertibleFromBytesP",
+            "mangledName": "$ss20ConvertibleFromBytesP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ConvertibleToBytes",
+            "printedName": "ConvertibleToBytes",
+            "usr": "s:s18ConvertibleToBytesP",
+            "mangledName": "$ss18ConvertibleToBytesP"
           },
           {
             "kind": "Conformance",
@@ -185136,6 +185629,9 @@
             "moduleName": "EmfiBaasSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : EmfiBaasSDK.CustomTextEditorProtocol>",
             "sugared_genericSig": "<T where T : EmfiBaasSDK.CustomTextEditorProtocol>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
@@ -185147,6 +185643,7 @@
         "intro_Macosx": "11.0",
         "intro_iOS": "14.0",
         "declAttributes": [
+          "Nonisolated",
           "Available",
           "Available",
           "Available",
@@ -185167,20 +185664,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -185291,6 +185774,13 @@
         ],
         "isExternal": true,
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
           {
             "kind": "Conformance",
             "name": "CVarArg",
@@ -185775,6 +186265,13 @@
             "printedName": "AccelerateMutableBuffer",
             "usr": "s:10Accelerate0A13MutableBufferP",
             "mangledName": "$s10Accelerate0A13MutableBufferP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
           },
           {
             "kind": "Conformance",
@@ -189497,20 +189994,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           }
         ]
       },
@@ -189760,6 +190243,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "ReferenceConvertible",
             "printedName": "ReferenceConvertible",
             "children": [
@@ -189936,6 +190426,13 @@
         ],
         "isExternal": true,
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
           {
             "kind": "Conformance",
             "name": "_FormatSpecifiable",
@@ -190875,6 +191372,9 @@
             "moduleName": "EmfiBaasSDK",
             "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : EmfiBaasSDK.TextFieldCustomStyle>",
             "sugared_genericSig": "<Label, T where Label : SwiftUI.View, T : EmfiBaasSDK.TextFieldCustomStyle>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
@@ -190890,6 +191390,7 @@
         "intro_tvOS": "13.0",
         "intro_watchOS": "6.0",
         "declAttributes": [
+          "Nonisolated",
           "Available",
           "Available",
           "Available",
@@ -190910,20 +191411,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -191211,6 +191698,9 @@
             "moduleName": "EmfiBaasSDK",
             "genericSig": "<τ_0_0, τ_1_0 where τ_0_0 : SwiftUI.View, τ_1_0 : EmfiBaasSDK.SecureTextFieldCustomStyle>",
             "sugared_genericSig": "<Label, T where Label : SwiftUI.View, T : EmfiBaasSDK.SecureTextFieldCustomStyle>",
+            "declAttributes": [
+              "Nonisolated"
+            ],
             "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
@@ -191226,6 +191716,7 @@
         "intro_tvOS": "13.0",
         "intro_watchOS": "6.0",
         "declAttributes": [
+          "Nonisolated",
           "Available",
           "Available",
           "Available",
@@ -191246,20 +191737,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "SendableMetatype",
-            "printedName": "SendableMetatype",
-            "usr": "s:s16SendableMetatypeP",
-            "mangledName": "$ss16SendableMetatypeP"
           },
           {
             "kind": "Conformance",
@@ -192176,7 +192653,6 @@
           "ObjC",
           "SynthesizedProtocol",
           "NonSendable",
-          "Sendable",
           "Dynamic"
         ],
         "superclassUsr": "c:objc(cs)NSFormatter",
@@ -192827,6 +193303,13 @@
           },
           {
             "kind": "Conformance",
+            "name": "CVAttachmentValueRepresentable",
+            "printedName": "CVAttachmentValueRepresentable",
+            "usr": "s:9CoreVideo30CVAttachmentValueRepresentableP",
+            "mangledName": "$s9CoreVideo30CVAttachmentValueRepresentableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "_FormatSpecifiable",
             "printedName": "_FormatSpecifiable",
             "children": [
@@ -192903,6 +193386,20 @@
             "printedName": "Comparable",
             "usr": "s:SL",
             "mangledName": "$sSL"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ConvertibleFromBytes",
+            "printedName": "ConvertibleFromBytes",
+            "usr": "s:s20ConvertibleFromBytesP",
+            "mangledName": "$ss20ConvertibleFromBytesP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "ConvertibleToBytes",
+            "printedName": "ConvertibleToBytes",
+            "usr": "s:s18ConvertibleToBytesP",
+            "mangledName": "$ss18ConvertibleToBytesP"
           },
           {
             "kind": "Conformance",
@@ -193509,6 +194006,28 @@
           },
           {
             "kind": "Conformance",
+            "name": "AccessibilityRotorContent",
+            "printedName": "AccessibilityRotorContent",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI25AccessibilityRotorContentP",
+            "mangledName": "$s7SwiftUI25AccessibilityRotorContentP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Commands",
             "printedName": "Commands",
             "children": [
@@ -193569,6 +194088,28 @@
             ],
             "usr": "s:7SwiftUI7GestureP",
             "mangledName": "$s7SwiftUI7GestureP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SceneAccessoryContent",
+            "printedName": "SceneAccessoryContent",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI21SceneAccessoryContentP",
+            "mangledName": "$s7SwiftUI21SceneAccessoryContentP"
           },
           {
             "kind": "Conformance",
@@ -194416,8 +194957,7 @@
           "SynthesizedProtocol",
           "SynthesizedProtocol",
           "SynthesizedProtocol",
-          "SynthesizedProtocol",
-          "Sendable"
+          "SynthesizedProtocol"
         ],
         "isFromExtension": true,
         "isExternal": true,
@@ -194531,28 +195071,28 @@
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/PublicInterface\/UIConfiguration.swift",
       "kind": "Array",
-      "offset": 1506,
+      "offset": 1659,
       "length": 18,
       "value": "[\"en-us\", \"es-us\"]"
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/PublicInterface\/UIConfiguration.swift",
       "kind": "BooleanLiteral",
-      "offset": 1611,
+      "offset": 1764,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/PublicInterface\/UIConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 6375,
+      "offset": 6882,
       "length": 7,
       "value": "\"en-us\""
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/PublicInterface\/UIConfiguration.swift",
       "kind": "StringLiteral",
-      "offset": 6485,
+      "offset": 6992,
       "length": 4,
       "value": "\"en\""
     },
@@ -194776,7 +195316,7 @@
     {
       "filePath": "@__swiftmacro_11EmfiBaasSDK0026SearchTextFieldswift_DsAGgfMX143_0_33_7D3B09A81ADDA4E29EFF7F6140533415Ll7PreviewfMf_.swift",
       "kind": "StringLiteral",
-      "offset": 637,
+      "offset": 660,
       "length": 2,
       "value": "\"\""
     },
@@ -194790,7 +195330,7 @@
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/Configuration\/ScreensFabric\/ScreensFabric.swift",
       "kind": "StringLiteral",
-      "offset": 8183,
+      "offset": 8238,
       "length": 11,
       "value": "\"paycom_us\""
     },
@@ -195721,14 +196261,14 @@
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/View\/CardProvisioning\/CardProvisioningView.swift",
       "kind": "StringLiteral",
-      "offset": 3121,
+      "offset": 3449,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/View\/CardProvisioning\/CardProvisioningView.swift",
       "kind": "StringLiteral",
-      "offset": 3146,
+      "offset": 3474,
       "length": 2,
       "value": "\"\""
     },
@@ -196757,7 +197297,7 @@
     {
       "filePath": "@__swiftmacro_11EmfiBaasSDK0026GeneralTextViewswift_DsAGgfMX138_0_33_00B39B53CE3466E26A8CC4F0A30E414CLl7PreviewfMf_.swift",
       "kind": "StringLiteral",
-      "offset": 637,
+      "offset": 660,
       "length": 2,
       "value": "\"\""
     },
@@ -199158,7 +199698,7 @@
     {
       "filePath": "@__swiftmacro_11EmfiBaasSDK0026SecureTextFieldswift_DsAGgfMX187_0_33_8724B98A2675E8001B8462A8F70113FCLl7PreviewfMf_.swift",
       "kind": "StringLiteral",
-      "offset": 637,
+      "offset": 660,
       "length": 5,
       "value": "\"123\""
     },
@@ -199662,14 +200202,14 @@
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/ViewModel\/VirtualCardViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1296,
+      "offset": 1299,
       "length": 33,
       "value": "\"otpValidation.resendCode.button\""
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/ViewModel\/VirtualCardViewModel.swift",
       "kind": "StringLiteral",
-      "offset": 1397,
+      "offset": 1400,
       "length": 38,
       "value": "\"otpValidation.resendCodeIn.button %@\""
     },
@@ -200026,7 +200566,7 @@
     {
       "filePath": "@__swiftmacro_11EmfiBaasSDK0027GeneralTextFieldswift_ovFAhfMX342_0_33_CC98197ED96AB953734A6B3D9FC2AF02Ll7PreviewfMf_.swift",
       "kind": "StringLiteral",
-      "offset": 639,
+      "offset": 662,
       "length": 2,
       "value": "\"\""
     },
@@ -200166,21 +200706,21 @@
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/View\/CardProvisioning\/ApplePushProvisioning\/PassKitView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6225,
+      "offset": 6222,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/View\/CardProvisioning\/ApplePushProvisioning\/PassKitView.swift",
       "kind": "IntegerLiteral",
-      "offset": 6230,
+      "offset": 6227,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/kostiantyn.kolontai\/Projects\/payfare-sdk-ios\/EmfiBaasSDK\/EmfiBaasSDK\/View\/ManageCard\/View\/CardProvisioning\/ApplePushProvisioning\/PassKitView.swift",
       "kind": "Array",
-      "offset": 6292,
+      "offset": 6289,
       "length": 2,
       "value": "[]"
     },
