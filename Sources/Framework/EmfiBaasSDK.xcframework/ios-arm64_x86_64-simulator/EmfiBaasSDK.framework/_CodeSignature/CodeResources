@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		zLghKeCnOq1jcKqLMdgA2mLb9/s=
+		jmS0IPWknhqN4Sa5Rcm+jq52fZs=
 		</data>
 		<key>Configuration.plist</key>
 		<data>
@@ -14,47 +14,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		zfaGExnUnLDzckxt0I3SjlV2afA=
+		lqE/ODMuxGW4SY9a/GXsOfgd0Zg=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		EyTeOFLMJ5xHU685UxXxHLJYd/A=
+		vgHVxKujIZmHRDbZJpIeEu8u6Zw=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		X3F7w6iVtVkLdaWvpN6yeKZpg2w=
+		0yYyKuWONPZZ989IiVrwBkiedPw=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		ERKaczKewp8O8E2BXbWhMf10Pkg=
+		JytJrOttO8Wf7yVgEKNVuPbpxnU=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		X3F7w6iVtVkLdaWvpN6yeKZpg2w=
+		0yYyKuWONPZZ989IiVrwBkiedPw=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		yblg3by3jZRZRS5tB2dj2mvagiI=
+		dLAlxJ42gyMNMCOryRx2uN+SfXQ=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		EyTeOFLMJ5xHU685UxXxHLJYd/A=
+		vgHVxKujIZmHRDbZJpIeEu8u6Zw=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		W7AJiJtkty1YKdAh69hLNydLZHc=
+		znWQBFjVI4Ea47DfIxj7dFxkoyU=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		x8ggvRQa95sivCb+IAvr6slaQEg=
+		srYOozmB05BTt0Uf1/zdaN/0AlA=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		W7AJiJtkty1YKdAh69hLNydLZHc=
+		znWQBFjVI4Ea47DfIxj7dFxkoyU=
 		</data>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		OmjHOBXHDHk8bS7YrFD7dEZG+yI=
+		QfwpKgl0666zcaBqcfi7xDb7Grc=
 		</data>
 		<key>OpenSans-Bold.ttf</key>
 		<data>
@@ -90,7 +90,7 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			dS+Mv65pSHqR7lZb2KI/0yRP3gI=
+			y7p+VNxYa58F3NIPM3mCQWYcxsc=
 			</data>
 			<key>optional</key>
 			<true/>
@@ -115,7 +115,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			NFNkYd9u1KMC0qYP+55+ag+R4KVH/EV0yR3qIx1AJPw=
+			6a6tAYDZ7KMZPaoxYF7cMhmPyNEczpfJ5heddL5DmL8=
 			</data>
 		</dict>
 		<key>Configuration.plist</key>
@@ -129,70 +129,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			/biizHrGfLJzLVJGuVjt05BEzymtSk6Rth8dUsAOl9Y=
+			5ZvI69QGkNNOh+/wjmZrWyS3UDhcfAHOyM7mvQNTW8I=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ouI4uhhqQNWycwXJ6R8DYqZdH92PnIUWl5DQ541PJfI=
+			sGnyj/NH66wcemAzDgMDFaQWxCc/udvNdrACjqDJR3I=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IN7ozzfWa/ybfPN37ifv8DZyNN2sQW8/OYMpzsVKIA8=
+			RAis/m/aJ3Vp75t/ehKhCP2chOfWPUWChoEOeBqFpAI=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ouI4uhhqQNWycwXJ6R8DYqZdH92PnIUWl5DQ541PJfI=
+			sGnyj/NH66wcemAzDgMDFaQWxCc/udvNdrACjqDJR3I=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Rec6maA1WXlPPb6qWNbCJJ0XmmiPYa+e6Tvj264oWlU=
+			mnlWovH57jh3nr+my45jtzw6NC4a1qruGjhoND+WqCA=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			/biizHrGfLJzLVJGuVjt05BEzymtSk6Rth8dUsAOl9Y=
+			5ZvI69QGkNNOh+/wjmZrWyS3UDhcfAHOyM7mvQNTW8I=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xzGsWA1Y0zVhmdq+TIkTuOj+YFHGESkMIp8dqRtOGv4=
+			y7VoO72yMK1EgyEuXFKZEdjrqqXfSlvevo1klqrybRw=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			s+gwnM876MfFsUuHY4KbCVOhJ6PUcrksRZXw7of+4hY=
+			GAiPARWKE6/nmOaw17TECUzpCzT3vxR8W4nNa18LJQg=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			xzGsWA1Y0zVhmdq+TIkTuOj+YFHGESkMIp8dqRtOGv4=
+			y7VoO72yMK1EgyEuXFKZEdjrqqXfSlvevo1klqrybRw=
 			</data>
 		</dict>
 		<key>Modules/EmfiBaasSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			vKmrwo42qanibGYFRXYngnxp5WTh1R3vbRi6o6VbpJs=
+			syQcvbK9pBxB2OOsUZPKskGik3X3G8BMKjb8LAXjil0=
 			</data>
 		</dict>
 		<key>OpenSans-Bold.ttf</key>
@@ -238,7 +238,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			r9Xfo3dg23su+4AOxOPRLPFNx2E10C7lFd99YQ+d370=
+			2aBkJWqs4tMwOPHXinUGvVExhMlbAJiyiJkPihiBLKQ=
 			</data>
 			<key>optional</key>
 			<true/>

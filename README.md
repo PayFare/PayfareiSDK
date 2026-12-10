@@ -1,4 +1,4 @@
-# PayfareiSDK, 0.4.2
+# PayfareiSDK, 0.4.3
  This package provide:
     * Activation physical card.
     * View Virtual card(new flow).
